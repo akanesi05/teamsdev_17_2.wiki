@@ -2,7 +2,7 @@
 Blog投稿画面
 
 ## URL
-/write_view/[id]
+/create
 
 ## コンポーネント一覧
 
