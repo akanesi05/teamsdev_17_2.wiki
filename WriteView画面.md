@@ -19,6 +19,6 @@ Blog投稿画面
 | ---- | ------------- | ------------ |
 | A-01 | 初期画面表示    | -            | 
 | A-02 | C-03入力       | onChange    |
-| A-03 | 写真           | onChange    |
-| A-04 | 本文           | onChange    |
+| A-03 | C-04アップロード | onChange    |
+| A-04 | C-05入力       | onChange    |
 | A-05 | createボタン   | onClick      |
