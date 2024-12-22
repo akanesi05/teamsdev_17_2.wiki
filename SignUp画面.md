@@ -1,4 +1,4 @@
-# SignUp画面
+1. # SignUp画面
 
 [![Image from Gyazo](https://i.gyazo.com/ab3646b817e39f9c7a2b6ff0b49ca144.png)](https://gyazo.com/ab3646b817e39f9c7a2b6ff0b49ca144)
 
@@ -61,7 +61,8 @@ MEMO
 ### A-01
      初期画面
 ### A-02
- 1.C-02の入力値が20文字を超えていないかチェックする。
+
+1. C-02の入力値が20文字を超えていないかチェックする。
    超えている場合
    C-04の下に赤文字で「名前は20文字以内で入力してください」とエラーメッセージを出す
    C-05をdisabledにする
